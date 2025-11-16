@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:yandex="http://news.yandex.ru">
+  <channel>
+    <title>Мой контент</title>
+    <link>https://github.com</link>
+    <description>Мой канал в Дзене</description>
+    
+    <item>
+      <title>Первый пост</title>
+      <description>Это мой первый пост для проверки</description>
+      <link>https://github.com</link>
+      <pubDate>Sun, 16 Nov 2025 19:00:00 +0000</pubDate>
+      <enclosure url="https://via.placeholder.com/1000x600?text=Картинка" type="image/jpeg"/>
+    </item>
+    
+  </channel>
+</rss>
